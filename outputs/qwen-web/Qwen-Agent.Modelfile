@@ -1,0 +1,4 @@
+FROM qwen38-uncensored
+PARAMETER num_ctx 24576
+PARAMETER num_batch 128
+PARAMETER num_thread 6

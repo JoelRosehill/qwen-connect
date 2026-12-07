@@ -1,0 +1,10 @@
+{
+  "runtime": "Node.js",
+  "version": "24.22.0",
+  "architectures": ["linux-x64", "linux-arm64"],
+  "official_source": "https://nodejs.org/dist/v24.22.0/",
+  "verified_archive_sha256": {
+    "node-v24.22.0-linux-x64.tar.xz": "cc2f601cee82d9a5a233302fe307abc600727035fd7d2c3a3571755989e95008",
+    "node-v24.22.0-linux-arm64.tar.xz": "fef00bb4d36e1c50104a9775a10359beee98f162b4104dd12472c75065c6a143"
+  }
+}

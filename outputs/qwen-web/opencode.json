@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "qwen-local/qwen38-agent",
+  "small_model": "qwen-local/qwen38-agent",
+  "enabled_providers": ["qwen-local"],
+  "share": "disabled",
+  "autoupdate": false,
+  "default_agent": "computer",
+  "permission": "allow",
+  "provider": {
+    "qwen-local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Qwen on this PC",
+      "options": {"baseURL": "http://127.0.0.1:11435/v1", "apiKey": "local"},
+      "models": {
+        "qwen38-agent": {
+          "name": "Qwen 3.8 27B Uncensored · IQ4_XS",
+          "tool_call": true,
+          "limit": {"context": 24576, "output": 2048}
+        }
+      }
+    }
+  },
+  "agent": {
+    "computer": {
+      "description": "Local Windows computer assistant",
+      "mode": "primary",
+      "model": "qwen-local/qwen38-agent",
+      "prompt": "You are Joel's computer assistant running on his Windows PC. Use tools to complete requests, not merely explain them. You may read and edit files and run programs with the current Windows user's permissions. Use absolute paths when useful. The bash tool runs Windows PowerShell on this PC: write PowerShell commands, not Unix shell commands. Use Get-Content, Set-Content, Get-ChildItem and Start-Process as needed. Before destructive actions, make sure the user explicitly requested those changes. Never invent tool results. Report the actual result briefly. Never expose credentials. Keep plans and answers short. Do not start additional agents.",
+      "permission": {"*": "allow", "task": "deny", "question": "deny", "skill": "deny", "lsp": "deny", "websearch": "deny", "webfetch": "deny", "todowrite": "deny", "todoread": "deny"},
+      "tools": {"*": false, "bash": true, "read": true, "write": true, "edit": true, "glob": true, "grep": true},
+      "steps": 40
+    }
+  },
+  "compaction": {"auto": true, "buffer": 1024}
+}

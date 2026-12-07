@@ -1,0 +1,26 @@
+# Private runtime state: login hash, paired devices, conversations, keys
+work/
+
+# Generated client bundles and archives
+outputs/clients/
+outputs/*.zip
+outputs/*.tar.gz
+outputs/*.part
+outputs/qwen-web/bin/
+outputs/qwen-web/.impeccable/
+outputs/*/server.txt
+*.url
+
+# Models and logs
+*.gguf
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

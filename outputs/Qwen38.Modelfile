@@ -1,0 +1,4 @@
+FROM orcarouter/Qwen3.8-27B-Uncensored:iq4_xs
+PARAMETER num_ctx 4096
+PARAMETER num_batch 128
+PARAMETER num_thread 6

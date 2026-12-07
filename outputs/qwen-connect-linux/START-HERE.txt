@@ -1,0 +1,23 @@
+QWEN CONNECT — LINUX COMPUTER API
+
+Copy this entire folder onto the Linux computer you want Qwen to control.
+
+1. Open the public web controller address in server.txt and sign in.
+2. Choose Connect Linux > Create pairing code.
+3. Open a terminal in this folder and run:
+
+   bash Connect-Linux.sh
+
+4. Paste the pairing code. Enter your Linux sudo password locally when asked.
+5. In the web controller, select this Linux computer, start Qwen, and send a task.
+
+The Linux side runs only a headless API. Your server runs Qwen and the agent.
+Both x64 and ARM64 runtimes are included in the Downloads folder. No model or
+OpenCode is installed on Linux. Commands and sudo are automatic after setup.
+
+The installer grants this Linux account full passwordless sudo. Its uninstaller
+removes that permission. See README.md for details and systemd requirements.
+
+If the server/tunnel restarts, its temporary public address changes. Update
+server.txt before setup, or use the README command to update an existing install.
+Leave the server and its tunnel running while using the Linux API.
